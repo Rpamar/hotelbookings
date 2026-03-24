@@ -12,12 +12,12 @@ A user-friendly web page for hotel room bookings.
 
 ## How to Use
 
-1. Open `index.html` in your web browser
-2. Select a room by clicking the "Select" button
-3. Enter your check-in and check-out dates
-4. Specify the number of guests
-5. Click "Calculate Total" to see the price
-6. Submit the booking form (demo only)
+## 1. Open `index.html` in your web browser
+## 2. Select a room by clicking the "Select" button
+## 3. Enter your check-in and check-out dates
+## 4. Specify the number of guests
+## 5. Click "Calculate Total" to see the price
+## 6. Submit the booking form (demo only)
 
 ## Files
 
