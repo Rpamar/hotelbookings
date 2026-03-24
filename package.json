@@ -1,0 +1,13 @@
+{
+  "name": "hotel-bookings",
+  "version": "1.0.0",
+  "description": "A user-friendly hotel booking web page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["hotel", "booking", "webpage"],
+  "author": "",
+  "license": "MIT"
+}

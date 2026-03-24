@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Bookings - Choose Your Room</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Hotel</h1>
+        <p>Book your perfect stay with us</p>
+    </header>
+
+    <main>
+        <section id="room-selection">
+            <h2>Choose Your Room</h2>
+            <div class="rooms">
+                <div class="room" data-price="100">
+                    <img src="room1.jpg" alt="Standard Room" onerror="this.src='https://via.placeholder.com/300x200?text=Standard+Room'">
+                    <h3>Standard Room</h3>
+                    <p>Comfortable room with basic amenities</p>
+                    <p class="price">$100/night</p>
+                    <button class="select-btn">Select</button>
+                </div>
+                <div class="room" data-price="150">
+                    <img src="room2.jpg" alt="Deluxe Room" onerror="this.src='https://via.placeholder.com/300x200?text=Deluxe+Room'">
+                    <h3>Deluxe Room</h3>
+                    <p>Spacious room with premium amenities</p>
+                    <p class="price">$150/night</p>
+                    <button class="select-btn">Select</button>
+                </div>
+                <div class="room" data-price="200">
+                    <img src="room3.jpg" alt="Suite" onerror="this.src='https://via.placeholder.com/300x200?text=Suite'">
+                    <h3>Suite</h3>
+                    <p>Luxurious suite with all amenities</p>
+                    <p class="price">$200/night</p>
+                    <button class="select-btn">Select</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking-form">
+            <h2>Booking Details</h2>
+            <form id="bookingForm">
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" required>
+
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout" required>
+
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" min="1" max="4" value="1" required>
+
+                <div id="selected-room">
+                    <p>Selected Room: <span id="selectedRoomName">None</span></p>
+                    <p>Price per night: $<span id="selectedRoomPrice">0</span></p>
+                </div>
+
+                <button type="button" id="calculateBtn">Calculate Total</button>
+                <p id="totalPrice">Total Price: $0</p>
+
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+
+        <section id="offers">
+            <h2>Special Offers</h2>
+            <ul>
+                <li>Early Bird Discount: 10% off for bookings 30 days in advance</li>
+                <li>Weekend Special: 15% off for Friday-Sunday stays</li>
+                <li>Family Package: Free breakfast for families with children</li>
+            </ul>
+        </section>
+
+        <section id="rules">
+            <h2>Rules and Regulations</h2>
+            <ul>
+                <li>Check-in time: 3:00 PM</li>
+                <li>Check-out time: 11:00 AM</li>
+                <li>No smoking in rooms</li>
+                <li>Pets are not allowed</li>
+                <li>Quiet hours: 10:00 PM - 8:00 AM</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hotel Bookings. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
